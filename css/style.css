@@ -1,0 +1,77 @@
+/* 1. Reset CSS e Estilos Globais*/
+:root {
+    --cor-fundo: #f0f2f5;
+    --cor-branco: #ffffff;
+    --cor-texto-primario: #1c1e21;
+    --cor-texto-segundario: #606770;
+    --cor-borda: #dcdfe3;
+    --cor-acento: #007bff;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column; /* deixa os itens em coluna */
+    font-family: Arial, sans-serif;
+    text-align: center; /* centraliza o texto */
+    background-color: black;
+}
+
+main .card{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 25px;
+    border: solid #1a1a1a 1px;
+    border-radius: 30px;
+    align-items: center;
+    text-align: center;
+    background-color: #1c1e21;
+    height: 800px;
+    width: 600px;
+}
+
+article .card_image-container img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+
+}
+
+article .card_info h2{
+    font-size: 32px;
+}
+
+article .card_info p{
+    color: var(--cor-texto-segundario);
+    font-size: 20px;
+}
+
+article .card_social {
+    display: flex;
+    padding: 30px;
+    flex-direction: column;
+    gap: 30px;
+}
+
+article .card_social a {
+    border: solid white 1px;
+    width: 400px;
+    height: 45px;
+    padding: 13px;
+    font-style: normal;
+    color: var(--cor-texto-primario);
+    font-size: 20px;
+    background-color: var(--cor-branco);
+    border-radius: 20px;
+    text-decoration: none;
+}
+
